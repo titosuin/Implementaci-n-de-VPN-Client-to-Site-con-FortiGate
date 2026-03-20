@@ -1,4 +1,4 @@
-# 🛡️ Implementación de VPN Client-to-Site con FortiGate 7.0.9
+# 🛡️ Implementación de VPN Client-to-Site con FortiGate
 
 **Estudiante:** Martin Alexander Perez Moya  
 **Matrícula:** 2024-2295  
